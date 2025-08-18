@@ -1,0 +1,279 @@
+{
+    "answer_1": [
+        {
+            "to": "hanako_sato@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_suzuki@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "jiro_yamada@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ken_nakamura@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "yu_kobayashi@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sasaki@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        },
+        {
+            "to": "mari_ito@example.co.jp",
+            "subject": "Test Case: 1",
+            "body": "This is a test email."
+        }
+    ],
+    "answer_2": [
+        {
+            "to": "kenta_yamamoto@example.co.jp",
+            "subject": "Test Case: 2",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_nakajima@example.co.jp",
+            "subject": "Test Case: 2",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sato@example.co.jp",
+            "subject": "Test Case: 2",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_tanaka@example.co.jp",
+            "subject": "Test Case: 2",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_suzuki@example.co.jp",
+            "subject": "Test Case: 2",
+            "body": "This is a test email."
+        }
+    ],
+    "answer_3": [
+        {
+            "to": "kenta_yamamoto@example.co.jp",
+            "subject": "Test Case: 3",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_nakajima@example.co.jp",
+            "subject": "Test Case: 3",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sato@example.co.jp",
+            "subject": "Test Case: 3",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_tanaka@example.co.jp",
+            "subject": "Test Case: 3",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_suzuki@example.co.jp",
+            "subject": "Test Case: 3",
+            "body": "This is a test email."
+        }
+    ],
+    "answer_4": [
+        {
+            "to": "kenta_suzuki@example.co.jp",
+            "subject": "Test Case: 4",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_nakamura@example.co.jp",
+            "subject": "Test Case: 4",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_ito@example.co.jp",
+            "subject": "Test Case: 4",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi2@example.co.jp",
+            "subject": "Test Case: 4",
+            "body": "This is a test email."
+        }
+    ],
+    "answer_5": [
+        {
+            "to": "hanako_sato@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_suzuki@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "jiro_yamada@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ken_nakamura@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "yu_kobayashi@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sasaki@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "mari_ito@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "kenta_suzuki@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_nakamura@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_ito@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi2@example.co.jp",
+            "subject": "Test Case: 5",
+            "body": "This is a test email."
+        }
+    ],
+    "answer_6": [
+        {
+            "to": "hanako_sato@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_suzuki@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "jiro_yamada@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ken_nakamura@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "yu_kobayashi@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sasaki@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "mari_ito@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "kenta_yamamoto@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_nakajima@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_sato@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "ichiro_tanaka@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_suzuki@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_sasaki@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "taro_yamada@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "kenta_suzuki@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "hanako_nakamura@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "daisuke_ito@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        },
+        {
+            "to": "misaki_takahashi2@example.co.jp",
+            "subject": "Test Case: 6",
+            "body": "This is a test email."
+        }
+    ]
+}

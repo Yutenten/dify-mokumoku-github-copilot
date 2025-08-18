@@ -1,0 +1,37 @@
+name: Docker Build (Smoke-Test Only)
+
+on:
+  push:
+    paths: ["Dockerfile*", ".github/workflows/docker-build.yml"]
+  pull_request:
+    paths: ["Dockerfile*", ".github/workflows/docker-build.yml"]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run hadolint
+        uses: hadolint/hadolint-action@v3.1.0
+        with:
+          dockerfile: ./Dockerfile
+          ignore: DL3008        # git / curl のバージョン固定警告を無視
+
+  build:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build image (no push)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile
+          push: false           # レジストリへは送らない
+          load: true            # ビルド後ローカルにロード
+          tags: local/test-image:latest
+          cache-from: type=gha
+          cache-to:   type=gha,mode=max
+      - name: Run smoke test
+        run: docker run --rm local/test-image:latest python -c "print('OK')"

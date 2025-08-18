@@ -1,0 +1,64 @@
+{
+  "name": "ai-native-development-tempelate",
+
+  "build": {
+    // Dev Container はプロジェクト直下にある Dockerfile を同一の階層に置く想定
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+
+  // コンテナ初回起動時：依存インストール＋Git フック生成
+  "postCreateCommand": "bash -lc 'rye sync && rye run pre-commit install --overwrite'",
+
+  // GitHub Codespaces のリソース設定
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb",
+    "storage": "32gb"
+  },
+
+  // ポートフォワーディング設定（必要に応じて追加）
+  "forwardPorts": [],
+
+  "customizations": {
+    "vscode": {
+      "settings": {
+        // Rye が生成する shim の python を VS Code に教える
+        "python.defaultInterpreterPath": "/root/.rye/shims/python",
+
+        // --- フォーマッタ & Lint 自動修正 ---
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff",
+          "editor.formatOnSave": true,
+          "editor.codeActionsOnSave": {
+            "source.fixAll.ruff": "explicit",
+            "source.organizeImports": "explicit"
+          }
+        },
+        "ruff.organizeImports": true,
+        "ruff.fixAll": true
+      },
+
+      // 推奨拡張機能
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "charliermarsh.ruff",
+        "tamasfe.even-better-toml",
+        "ms-vsliveshare.vsliveshare",
+        "github.copilot"
+
+      ]
+    },
+
+    "codespaces": {
+      "openFiles": [
+        "README.MD",
+        "docs/USAGE.md"
+      ]
+    }
+  },
+
+  // root ユーザーで動かす（必要に応じて変更可）
+  "remoteUser": "root"
+}

@@ -1,0 +1,20 @@
+{   
+    // Ruff拡張をデフォルトのフォーマッタとして指定（Black相当の整形を実行）
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    // ファイル保存時にフォーマッタとコードアクションを実行
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.ruff": "always",       // Ruffで修正可能な問題をまとめて修正
+        "source.organizeImports": "always"    // インポートの自動整理（不要インポート削除・ソート）
+    },
+    // Ruff拡張の動作オプション（インポート整理と全問題修正を有効化）
+    "ruff.organizeImports": true,
+    "ruff.fixAll": true,
+    // Pylanceの型チェックレベル（"basic"で型ヒント不一致などを警告表示）
+    "python.analysis.typeCheckingMode": "basic",
+    "python.defaultInterpreterPath": "/root/.rye/shims/python",
+    "python.analysis.extraPaths": [
+        "/workspaces/ai-native-training/.venv/lib/python3.12/site-packages",
+        "./src/exercises/tdd/exercises_FizzBuzz"
+    ]
+}

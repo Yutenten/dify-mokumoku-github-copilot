@@ -1,0 +1,33 @@
+name: Lint & Test
+on: [push, pull_request]
+
+env:
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: eifinger/setup-rye@v4
+        with:
+          version: "0.44.0"
+
+      - name: Pin Python
+        run: rye pin ${{ env.PYTHON_VERSION }}
+
+      # dev 依存を含めてインストール
+      - name: Sync dependencies
+        run: rye sync
+
+      # Ruff のツール shim を合わせる
+      - name: Ensure Ruff 0.4.5 tool
+        run: rye tools install ruff==0.4.5
+
+      # --------- ここからチェックだけ ---------
+      - name: Ruff lint (no fix)
+        run: rye run ruff check --output-format=github .
+
+      - name: Ruff format check (no fix)
+        run: rye run ruff format --check .

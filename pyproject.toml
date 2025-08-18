@@ -1,0 +1,79 @@
+[project]
+name        = "ai-native-development-nri"
+version     = "0.1.0"
+description = "NRI様向けAIネイティブ開発研修"
+
+# ------------------------------------------------------------
+# Rye ────────────────────────────────────────────────────────
+# ------------------------------------------------------------
+[tool.rye]
+managed = true
+dev-dependencies = [
+  "ruff==0.4.5",
+  "black==25.1.0",
+  "pytest==8.2.0",
+  "pre-commit==3.7.1"
+]
+
+# ------------------------------------------------------------
+# Convenient Rye scripts
+# ------------------------------------------------------------
+[tool.rye.scripts]
+lint      = "ruff check src tests"
+format    = "ruff format src tests"
+pytest    = "pytest"
+lint-fix  = { chain = [
+  "ruff check --fix src tests",
+  "ruff format src tests",
+  "ruff check src tests"    # 最後にもう一度チェックを行い、フォーマット後に残った問題を確認
+]}
+
+# ------------------------------------------------------------
+# Ruff ────────────────────────────────────────────────────────
+# ------------------------------------------------------------
+[tool.ruff]
+line-length    = 88          # Black と統一
+target-version = "py312"
+exclude        = ["dist", "build", ".venv", ".git"]
+
+# -- Lint ルールセット
+[tool.ruff.lint]
+# 必須ルールを広めに取り、欠落 docstring・例外 msg・Pytest も検出
+select = [
+  "E",   # pycodestyle
+  "F",   # pyflakes
+  "I",   # isort互換
+  "B",   # bugbear
+  "D",   # docstring
+  "EM",  # errmsg
+  "PT",  # pytest-style
+  "ANN"  # annotations
+]
+# 例外的に緩めるルール
+ignore = [
+    "D104",  # モジュール docstring の前後に空行を強制するルールを無効化
+    "D105",  # マジックメソッド（__init__ など）の docstring がなくても OK にする
+    "D203",  # クラス docstring の前後に空行を強制するルールを無効化
+    "D213",  # 複数行 docstring の要約を 2 行目から始めるルールを無効化
+    "D100",  # 公開モジュールに docstring が無くても警告しない
+    "D400",  # docstringの始めに、ピリオドを入れるルールを無効化
+    "E501",  # 行長（デフォルトは 88 文字）超過を許容する
+    "EM101", # エラーメッセージのフォーマットを許容する
+    "PT001", # @pytest.fixture の括弧スタイルを許容
+    "ANN101", # self引数の型アノテーションが無くても警告しない
+]
+
+# -- Formatter（任意）
+[tool.ruff.format]
+quote-style = "double"
+line-ending = "auto"
+
+# ------------------------------------------------------------
+# Black ──────────────────────────────────────────────────────
+# ------------------------------------------------------------
+[tool.black]
+line-length    = 88
+target-version = ["py312"]
+preview        = false
+
+
