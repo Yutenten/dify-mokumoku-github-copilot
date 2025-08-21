@@ -4,5 +4,14 @@ repos:
     hooks:
       - id: ruff
         args: [--fix, --config=pyproject.toml]
+        exclude: src/.*work.*\.py
       - id: ruff-format
         args: [--config=pyproject.toml]
+        exclude: src/.*work.*\.py
+
+  - repo: https://github.com/psf/black
+    rev: 25.1.0
+    hooks:
+      - id: black
+        language_version: python3
+        exclude: src/.*work.*\.py

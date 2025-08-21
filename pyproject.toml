@@ -2,6 +2,11 @@
 name        = "ai-native-development-nri"
 version     = "0.1.0"
 description = "NRI様向けAIネイティブ開発研修"
+dependencies = [
+    "pytest-benchmark>=5.1.0",
+  "openai>=1.40.0",
+  "python-dotenv>=1.0.0",
+]
 
 # ------------------------------------------------------------
 # Rye ────────────────────────────────────────────────────────

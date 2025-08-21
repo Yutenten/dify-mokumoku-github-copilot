@@ -1,0 +1,33 @@
+name: Lint & Test                      # ワークフロー名
+on: [push, pull_request]               # push と PR で起動
+
+env:
+  PYTHON_VERSION: "3.12"               # 使いたいPythonのバージョン（環境変数）
+
+jobs:
+  lint-test:                           # ジョブ：Lint とフォーマットのチェック
+    runs-on: ubuntu-latest             # Ubuntuランナーで実行
+    steps:
+      - uses: actions/checkout@v4      # コードを取得
+
+      - uses: eifinger/setup-rye@v4    # Rye（Pythonツールチェーン管理）のセットアップ
+        with:
+          version: "0.44.0"            # 導入するRyeのバージョン
+
+      - name: Pin Python               # プロジェクトで使うPython版を固定（Rye）
+        run: rye pin ${{ env.PYTHON_VERSION }}
+
+      # dev 依存を含めてインストール
+      - name: Sync dependencies        # 依存関係を同期（本体＋開発用をまとめて導入）
+        run: rye sync
+
+      # Ruff のツール shim を合わせる
+      - name: Ensure Ruff 0.4.5 tool   # Ruffの指定バージョンをツールとして用意
+        run: rye tools install ruff==0.4.5
+
+      # --------- ここからチェックだけ ---------
+      - name: Ruff lint (no fix)       # Lintチェック（自動修正はしない）
+        run: rye run ruff check --output-format=github .
+
+      - name: Ruff format check (no fix) # フォーマットが整っているか検査（修正しない）
+        run: rye run ruff format --check .

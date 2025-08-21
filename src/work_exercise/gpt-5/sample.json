@@ -1,0 +1,4 @@
+{
+  "sql": "-- 以下にSQLクエリを生成します. SELECT customer_id, total_amount FROM orders WHERE total_amount > 500;",
+  "description": "上記のクエリは..."
+}
